@@ -57,3 +57,4 @@ __pycache__/
 # sreagent: local test inputs (copies of example alerts, scratch questions)
 src/sreagent/my-*
 src/sreagent/*.local.json
+.venv/
